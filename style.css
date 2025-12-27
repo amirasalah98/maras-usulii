@@ -1,0 +1,293 @@
+@font-face {
+    font-family: "Oxtail OT W00 Medium";
+    src: url("https://db.onlinewebfonts.com/t/b0d1cda5090fbbefca312bc46e187fb3.eot");
+    src: url("https://db.onlinewebfonts.com/t/b0d1cda5090fbbefca312bc46e187fb3.eot?#iefix")format("embedded-opentype"),
+    url("https://db.onlinewebfonts.com/t/b0d1cda5090fbbefca312bc46e187fb3.woff2")format("woff2"),
+    url("https://db.onlinewebfonts.com/t/b0d1cda5090fbbefca312bc46e187fb3.woff")format("woff"),
+    url("https://db.onlinewebfonts.com/t/b0d1cda5090fbbefca312bc46e187fb3.ttf")format("truetype"),
+    url("https://db.onlinewebfonts.com/t/b0d1cda5090fbbefca312bc46e187fb3.svg#Oxtail OT W00 Medium")format("svg");
+}
+
+body{
+    font-family: 'Oxtail OT W00 Medium'!important;
+    overflow-x: hidden;
+    background-color: #B22025!important;
+}
+nav{
+    background-color: white!important;
+    color: #B22025;
+}
+nav img{
+    width: 8%;
+}
+nav li{
+    list-style-type: none;
+}
+nav li a{
+    font-weight: bold;
+    color: #B22025;
+}
+.important-text h1{
+    color: white;
+    letter-spacing: .3vw;
+    font-size: 4.2vw;
+}
+h2{
+    font-size: 3vw!important;
+    letter-spacing: .3vw;
+}
+h4{
+    font-size: 2.3vw!important;
+}
+p,span,a{
+    font-size: 1.4vw!important;
+}
+.faq{
+    color: white;
+}
+.faq .active{
+    text-shadow: 2px 2px black;
+}
+.important-text h1, .faq h2{
+    color: white;
+}
+.important-text h2{
+    color: #E9B534;
+}
+.important-text span,.important-text p, .faq p,.faq span{
+    font-weight: 500;
+    color: white;
+    
+}
+.important-text h4{
+    color: white;
+}
+.answer{
+    display: none;
+    padding: 1rem;
+    background-color: #bc6a6d61;
+    margin-top: -2vw;
+    box-shadow: 0px 3px 4px 0px rgba(0,0,0,0.1);
+}
+
+.question{
+    cursor: pointer;
+    /* border-bottom: 2px solid #303030; */
+}
+hr{
+    border: 1px solid #fff!important;
+    opacity: 1!important;
+    margin-top: 0!important;
+    margin-bottom: 2vw!important;
+}
+.fa-chevron-up{
+    color:white;
+}
+
+#form h2,.thankyou-text h2{
+    color: #B22025;
+    font-weight: bold;
+    /* background-color: #E9B534; */
+}
+
+.to-form{
+    color: #E9B534;
+    text-decoration: underline;
+}
+.form-title,.thankyou-text{
+    background-color: #E9B534;
+}
+.thankyou-text p{
+    color: white;
+    margin-bottom: 5vw!important;
+}
+#form-widget{
+    margin-bottom: 5vw;
+    color: white;
+    width: 80%;
+}
+#form-widget .field-input{
+    height: 2.2rem;
+    outline-color: transparent;
+    border: none;
+    border-radius: 0pt;
+    box-shadow: 0 0 0 1pt rgba(0, 0, 0, 0.049);
+}
+#form-widget>div{
+    margin: unset!important;
+}
+#form-widget a{
+    color: #E9B534;
+}
+#form-widget p{
+    margin-bottom: 0!important;
+}
+#form-widget span,#form-widget p{
+    /* font-family: Arial, Helvetica, sans-serif!important; */
+}
+.react-tel-input .form-control{
+    /* height: unset!important; */
+    border-radius: 2px!important;
+    border: 1px solid rgb(118, 118, 118)!important;
+    line-height: 1vw!important;
+    
+}
+.react-tel-input>.form-control {
+    width: 100%!important;
+}
+.form-group{
+    margin-top: 1vw;
+}
+.react-tel-input{
+    width: 100%!important;
+}
+.submit-button{
+    width: 100%!important;
+    background-color: #E9B534;
+    margin-top: 1vw;
+    color: white;
+}
+.submit-button:hover{
+    background-color: #C16832;
+}
+
+.react-tel-input {
+    margin-bottom: 1vw;
+    overflow: hidden!important;
+}
+.Form{
+    gap: 0!important;
+}
+.back-to-top{
+    background-color: white;
+    padding: 1vw;
+    cursor: pointer;
+    /* font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */
+}
+.back-to-top a,.fa-chevron-up:before {
+    color: #B22025!important;
+    font-weight: bold;
+}
+a{
+    text-decoration: none!important;
+    
+    padding: 2px;
+}
+footer{
+    background-color: #E9B534;
+    /* font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; */
+}
+footer .logo-sec{
+    width: 25%!important;
+}
+footer h5, footer a{
+    color: white;
+    font-weight: 300;
+}
+.footer-links{
+    margin-right: 1.5vw;
+}
+.border-start{
+    height: fit-content;
+}
+.copyRights, .copyRights-1{
+    /* background-color: #B22025; */
+    color: white;
+    height: 2.5vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.copyRights p{
+    margin-top: -1vw;
+}
+/* Products */
+.product{
+    width: 30%;
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 13px;
+    padding: 2vw;
+}
+.product hr{
+    border: 1px solid #E9B534!important;
+    
+
+}
+.product h6:first-of-type{
+    color: #B22025;
+}
+.product img{
+    margin-bottom: 2vw;
+}
+footer h6{
+    color: white;
+}
+@media (min-width: 768px){
+.container {
+    width: 80%;
+}
+}
+@media (max-width: 991px){
+    .react-tel-input{
+        width: 100%!important;
+    }
+}
+@media (max-width: 767px){
+    p,span,a{
+        font-size: 2.5vw;
+    }
+    .react-tel-input{
+        width: 100%!important;
+    }
+    nav img{
+        margin: auto!important;
+        width: 3.5rem;
+    }
+    
+    
+    footer>div:first-child{
+        align-items: flex-start!important;
+        width: 90%;
+    }
+    
+   
+    }
+    @media (max-width: 575px){
+        p,a,span{
+            font-size: .6rem!important;
+        }
+        .product{
+            width: 100%;
+            padding: 3vw;
+            margin: auto;
+        }
+        footer .logo-sec {
+            width: 100px!important;
+        }
+        h1{
+            font-size: 8vw!important;
+        }
+        h2 {
+            font-size: 5.5vw!important;
+        }
+        h4{
+            font-size: 3.2vw!important;
+        }
+        .faq h2{
+            margin-top:-20px;
+        }
+        .answer{
+            
+            box-shadow: 0px 3px 4px 0px rgba(0,0,0,0.1);
+        }
+        /* form */
+        #form-widget{
+            width: 100%!important;
+        }
+        #form-widget>div{
+            width: 100%!important;
+        }
+        .copyRights p{
+            margin-top: -2vw;
+        }
+        
+    }
